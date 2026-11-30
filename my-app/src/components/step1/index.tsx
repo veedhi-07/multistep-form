@@ -36,7 +36,7 @@ export default function Step1() {
                 <FormField
                   id="firstname"
                   name="firstname"
-                  label="First Name"
+                  label="FirstName"
                   placeholder="Enter your first name"
                   value={values.firstname}
                   onChange={handleChange}
@@ -48,7 +48,7 @@ export default function Step1() {
               <FormField
                 id="lastname"
                 name="lastname"
-                label="Last Name"
+                label="LastName"
                 placeholder="Enter your last name"
                 value={values.lastname}
                 onChange={handleChange}
