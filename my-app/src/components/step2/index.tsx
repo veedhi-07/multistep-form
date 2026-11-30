@@ -48,7 +48,7 @@ export default function Step2() {
             <FormObserver values={values} setStep2Data={setStep2Data} />
             <>
               <CountrySelect
-                placeHolder="Select Country"
+                placeHolder="Select Your Country"
                 inputClassName="..."
                 onChange={(country) => {
                   setFieldValue("countryId", country);
