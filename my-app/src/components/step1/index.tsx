@@ -42,7 +42,7 @@ export default function Step1() {
                   onChange={handleChange}
                   onBlur={handleBlur}
                   error={errors.firstname}
-                  touched={touched.firstname}
+                  // touched={touched.firstname}
                 />
               </div>
               <FormField
@@ -54,7 +54,7 @@ export default function Step1() {
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.lastname}
-                touched={touched.lastname}
+                // touched={touched.lastname}
               />
               <FormField
                 id="email"
@@ -65,7 +65,7 @@ export default function Step1() {
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.email}
-                touched={touched.email}
+                // touched={touched.email}
               />
               <FormField
                 id="phone"
@@ -76,7 +76,7 @@ export default function Step1() {
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.phone}
-                touched={touched.phone}
+                // touched={touched.phone}
               />
               <PaginationComponent
                 onNext={() => navigate("/step2", { replace: true })}
