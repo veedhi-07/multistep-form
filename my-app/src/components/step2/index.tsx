@@ -1,5 +1,3 @@
-import { addressSchema } from "../../utils/validation";
-import FormField from "../common/formfield";
 import { Formik, Form } from "formik";
 import type { FormValues } from "../../types/index";
 import { useLocalStorage } from "../../utils/localStorage";
@@ -22,6 +20,9 @@ export default function Step2() {
     city: "",
     country: "",
     state: "",
+    // countryId: 0,
+    // stateId: 0,
+    // cityId: 0,
     // zipCode: "",
   };
   const [countryId, setCountryId] = useState(0);
@@ -35,6 +36,7 @@ export default function Step2() {
     <AppLayout title="Step 2: Address Information">
       <Formik<FormValues>
         initialValues={step2Data}
+        enableReinitialize
         onSubmit={(values) => {
           console.log(values);
           navigate("/step3");
@@ -43,10 +45,6 @@ export default function Step2() {
       >
         {({
           values,
-          handleChange,
-          handleBlur,
-          errors,
-          touched,
           setFieldValue,
         }) => (
           <Form>
@@ -104,16 +102,12 @@ export default function Step2() {
                 inputClassName="..."
                 onChange={(country) => {
                   // console.log(country);
-                  if ("id" in country) {
-                    setCountryId(country.id);
-                    const selectedCountry = country;
-                    setFieldValue("country", selectedCountry.name);
-                    setFieldValue("state", "");
-                    setFieldValue("city", "");
+                  setFieldValue("countryId", country);
+                  setFieldValue("state", "");
+                  setFieldValue("city", "");
 
-                    setStateId(0);
-                    setCityId(0);
-                  }
+                  setStateId(0);
+                  setCityId(0);
                 }}
               />
               {!isCountry && (
