@@ -60,7 +60,7 @@ export default function Step1() {
                 id="email"
                 name="email"
                 label="Email"
-                placeholder="Enter your email"
+                placeholder="Enter email"
                 value={values.email}
                 onChange={handleChange}
                 onBlur={handleBlur}
