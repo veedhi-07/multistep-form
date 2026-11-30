@@ -61,7 +61,7 @@ export default function Step2() {
               />
               {!isCountry && (
                 <StateSelect
-                  placeHolder="Select State"
+                  placeHolder="Select the state where you reside."
                   countryid={countryId}
                   onChange={(state) => {
                     if ("id" in state) {
