@@ -51,7 +51,6 @@ export default function Step2() {
                 placeHolder="Select Country"
                 inputClassName="..."
                 onChange={(country) => {
-                  // console.log(country);
                   setFieldValue("countryId", country);
                   setFieldValue("state", "");
                   setFieldValue("city", "");
@@ -63,7 +62,6 @@ export default function Step2() {
               {!isCountry && (
                 <StateSelect
                   placeHolder="Select State"
-                  // inputClassName="..."
                   countryid={countryId}
                   onChange={(state) => {
                     if ("id" in state) {
@@ -72,15 +70,12 @@ export default function Step2() {
                       setFieldValue("city", "");
                       setCityId(0);
                     }
-                    // console.log(state);
-                    // if ("id" in state) setStateId(state.id);
                   }}
                 />
               )}
               {!isState && (
                 <CitySelect
                   placeHolder="Select City"
-                  // inputClassName="..."
                   countryid={countryId}
                   stateid={stateId}
                   onChange={(city) => {
