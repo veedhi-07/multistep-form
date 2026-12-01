@@ -36,36 +36,36 @@ export default function Step1() {
                 <FormField
                   id="firstname"
                   name="firstname"
-                  label="First Name"
+                  label="FirstName"
                   placeholder="Enter your first name"
                   value={values.firstname}
                   onChange={handleChange}
                   onBlur={handleBlur}
                   error={errors.firstname}
-                  touched={touched.firstname}
+                  // touched={touched.firstname}
                 />
               </div>
               <FormField
                 id="lastname"
                 name="lastname"
-                label="Last Name"
+                label="LastName"
                 placeholder="Enter your last name"
                 value={values.lastname}
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.lastname}
-                touched={touched.lastname}
+                // touched={touched.lastname}
               />
               <FormField
                 id="email"
                 name="email"
                 label="Email"
-                placeholder="Enter your email"
+                placeholder="Enter email"
                 value={values.email}
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.email}
-                touched={touched.email}
+                // touched={touched.email}
               />
               <FormField
                 id="phone"
@@ -76,7 +76,7 @@ export default function Step1() {
                 onChange={handleChange}
                 onBlur={handleBlur}
                 error={errors.phone}
-                touched={touched.phone}
+                // touched={touched.phone}
               />
               <PaginationComponent
                 onNext={() => navigate("/step2", { replace: true })}

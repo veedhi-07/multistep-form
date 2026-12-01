@@ -22,5 +22,8 @@ export interface FormValues {
   city?: string;
   country?: string;
   state?: string;
+  countryId?: number;
+  cityId?: number;
+  stateId?: number;
   // zipCode?: string;
 }

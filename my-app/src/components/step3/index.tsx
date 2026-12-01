@@ -35,6 +35,7 @@ export default function Step3() {
           <p>Email: {step1Data.email}</p>
 
           <p>Phone: {step1Data.phone}</p>
+          <p>Role:{step1Data.role}</p>
         </div>
 
         <div>
@@ -54,13 +55,6 @@ export default function Step3() {
           isLastStep={true}
           onNext={handleSubmit}
         />
-        {/* <button
-          type="button"
-          onClick={handleSubmit}
-          className="px-4 py-2 bg-blue-500 text-white rounded"
-        >
-          Submit
-        </button> */}
       </div>
     </AppLayout>
   );
