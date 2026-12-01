@@ -35,6 +35,7 @@ export default function Step3() {
           <p>Email: {step1Data.email}</p>
 
           <p>Phone: {step1Data.phone}</p>
+          <p>Role:{step1Data.role}</p>
         </div>
 
         <div>
