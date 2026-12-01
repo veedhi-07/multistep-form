@@ -40,8 +40,8 @@ export default function Step1() {
                   placeholder="Enter your first name"
                   value={values.firstname}
                   onChange={handleChange}
-                  // onBlur={handleBlur}
-                  // error={errors.firstname}
+                  onBlur={handleBlur}
+                  error={errors.firstname}
                   // touched={touched.firstname}
                 />
               </div>
@@ -52,8 +52,8 @@ export default function Step1() {
                 placeholder="Enter your last name"
                 value={values.lastname}
                 onChange={handleChange}
-                // onBlur={handleBlur}
-                // error={errors.lastname}
+                onBlur={handleBlur}
+                error={errors.lastname}
                 // touched={touched.lastname}
               />
               <FormField
@@ -63,8 +63,8 @@ export default function Step1() {
                 placeholder="Enter email"
                 value={values.email}
                 onChange={handleChange}
-                // onBlur={handleBlur}
-                // error={errors.email}
+                onBlur={handleBlur}
+                error={errors.email}
                 // touched={touched.email}
               />
               <FormField
@@ -74,8 +74,8 @@ export default function Step1() {
                 placeholder="Enter your phone number"
                 value={values.phone}
                 onChange={handleChange}
-                // onBlur={handleBlur}
-                // error={errors.phone}
+                onBlur={handleBlur}
+                error={errors.phone}
                 // touched={touched.phone}
               />
               <PaginationComponent
