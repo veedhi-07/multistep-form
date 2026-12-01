@@ -14,7 +14,7 @@ function App() {
       <Route path="/step3" element={<Step3 />} />
       <Route path="/final" element={<Final />} />
     </Routes>
-    // <h1>Hello</h1>
+    <h1>Hello</h1>
   );
 }
 export default App;
